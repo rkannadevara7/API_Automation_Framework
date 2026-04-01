@@ -1,0 +1,21 @@
+22:31:53.865 [main] INFO  api.test.UserTests - ************** Creating User ****************
+22:31:56.031 [main] INFO  api.test.UserTests - ************** Reading User Details ****************
+22:31:57.627 [main] INFO  api.test.UserTests - ************** User Details Displayed ****************
+22:31:57.630 [main] INFO  api.test.UserTests - ************** Updating User Details ****************
+22:31:59.162 [main] INFO  api.test.UserTests - ************** User Details updated ****************
+22:31:59.164 [main] INFO  api.test.UserTests - ************** Deleting User Details ****************
+22:32:00.697 [main] INFO  api.test.UserTests - ************** User Details Deleted ****************
+22:44:05.723 [main] INFO  api.test.UserTests - ************** Creating User ****************
+22:44:07.784 [main] INFO  api.test.UserTests - ************** Reading User Details ****************
+22:44:09.176 [main] INFO  api.test.UserTests - ************** User Details Displayed ****************
+22:44:09.179 [main] INFO  api.test.UserTests - ************** Updating User Details ****************
+22:44:10.600 [main] INFO  api.test.UserTests - ************** User Details updated ****************
+22:44:10.602 [main] INFO  api.test.UserTests - ************** Deleting User Details ****************
+22:44:11.942 [main] INFO  api.test.UserTests - ************** User Details Deleted ****************
+22:46:45.171 [main] INFO  api.test.UserTests - ************** Creating User ****************
+22:46:47.066 [main] INFO  api.test.UserTests - ************** Reading User Details ****************
+22:46:48.335 [main] INFO  api.test.UserTests - ************** User Details Displayed ****************
+22:46:48.338 [main] INFO  api.test.UserTests - ************** Updating User Details ****************
+22:46:49.593 [main] INFO  api.test.UserTests - ************** User Details updated ****************
+22:46:49.595 [main] INFO  api.test.UserTests - ************** Deleting User Details ****************
+22:46:51.103 [main] INFO  api.test.UserTests - ************** User Details Deleted ****************
